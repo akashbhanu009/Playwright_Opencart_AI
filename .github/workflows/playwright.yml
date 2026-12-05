@@ -71,6 +71,9 @@ jobs:
     timeout-minutes: 60
     if: github.event_name != 'pull_request'
     runs-on: [self-hosted, Windows, X64]
+    defaults:
+      run:
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -command ". '{0}'"
 
     steps:
       - name: 📥 Checkout Repository
