@@ -69,7 +69,8 @@ on:
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: windows-latest
+    if: github.event_name != 'pull_request'
+    runs-on: [self-hosted, Windows, X64]
 
     steps:
       - name: 📥 Checkout Repository
@@ -100,6 +101,13 @@ jobs:
           npx playwright test --grep "@$tag" $browserFlag $modeFlag --reporter=dot --output=test-results
         env:
           CI: "1"
+          DB_HOST: ${{ vars.DB_HOST || 'localhost' }}
+          DB_PORT: ${{ vars.DB_PORT || '3306' }}
+          DB_USER: ${{ secrets.DB_USER || 'root' }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          DB_NAME: ${{ vars.DB_NAME || 'opencart_db' }}
+          ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME || 'admin' }}
+          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD || 'admin' }}
 
       - name: 📊 Upload Playwright HTML Report
         if: always()
