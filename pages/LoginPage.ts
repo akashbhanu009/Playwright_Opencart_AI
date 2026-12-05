@@ -25,4 +25,20 @@ export class LoginPage {
         await this.loginButton.click();
         await this.page.waitForURL(/route=account\/account/, { timeout: 30000 });
     }
+
+    /** Enter credentials without submitting the login form. */
+    async enterCredentials(email: string, password: string): Promise<void> {
+        await this.emailInput.fill(email);
+        await this.passwordInput.fill(password);
+    }
+
+    /** Submit the login form. */
+    async submit(): Promise<void> {
+        await this.loginButton.click();
+    }
+
+    /** Get the login failure warning displayed by OpenCart. */
+    getWarning(): Locator {
+        return this.page.locator('.alert-danger');
+    }
 }
