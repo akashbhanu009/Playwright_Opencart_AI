@@ -1,0 +1,180 @@
+- generic [ref=f4e2]:
+  - banner [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link [ref=f4e5] [cursor=pointer]:
+        - /url: http://localhost/opencart/admin/index.php?route=common/dashboard&user_token=c6de727f20904ecf9d9b7e40a8541daa
+        - img "OpenCart" [ref=f4e6]
+      - list [ref=f4e7]:
+        - listitem [ref=f4e8]:
+          - link [ref=f4e9] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f4e11]:
+          - link [ref=f4e12] [cursor=pointer]:
+            - /url: en-gb
+            - img "English" [ref=f4e13]
+        - listitem [ref=f4e14]:
+          - link [ref=f4e15] [cursor=pointer]:
+            - /url: "#"
+            - img "John Doe" [ref=f4e16]
+            - generic [ref=f4e17]: John Doe
+        - listitem [ref=f4e19]:
+          - link "Logout" [ref=f4e20] [cursor=pointer]:
+            - /url: http://localhost/opencart/admin/index.php?route=common/logout&user_token=c6de727f20904ecf9d9b7e40a8541daa
+  - navigation [ref=f4e22]:
+    - generic [ref=f4e23]: Navigation
+    - list [ref=f4e25]:
+      - listitem [ref=f4e26]:
+        - link "Dashboard" [ref=f4e27] [cursor=pointer]:
+          - /url: http://localhost/opencart/admin/index.php?route=common/dashboard&user_token=c6de727f20904ecf9d9b7e40a8541daa
+      - listitem [ref=f4e29]:
+        - link "Catalog " [ref=f4e30] [cursor=pointer]:
+          - /url: "#collapse-1"
+        - text:                 
+      - listitem [ref=f4e32]:
+        - link "CMS " [ref=f4e33] [cursor=pointer]:
+          - /url: "#collapse-2"
+        - text:    
+      - listitem [ref=f4e35]:
+        - link "Extensions " [ref=f4e36] [cursor=pointer]:
+          - /url: "#collapse-3"
+        - text:       
+      - listitem [ref=f4e38]:
+        - link "Design " [ref=f4e39] [cursor=pointer]:
+          - /url: "#collapse-4"
+        - text:     
+      - listitem [ref=f4e41]:
+        - link "Sales " [ref=f4e42] [cursor=pointer]:
+          - /url: "#collapse-5"
+        - text:   
+      - listitem [ref=f4e44]:
+        - link "Customers " [ref=f4e45] [cursor=pointer]:
+          - /url: "#collapse-6"
+        - text:     
+      - listitem [ref=f4e47]:
+        - link "Marketing " [ref=f4e48] [cursor=pointer]:
+          - /url: "#collapse-7"
+        - text:    
+      - listitem [ref=f4e50]:
+        - link "System " [ref=f4e51] [cursor=pointer]:
+          - /url: "#collapse-8"
+        - text:                                   
+      - listitem [ref=f4e53]:
+        - link "Reports " [ref=f4e54] [cursor=pointer]:
+          - /url: "#collapse-9"
+        - text:   
+    - list [ref=f4e57]:
+      - listitem [ref=f4e58]:
+        - generic [ref=f4e59]:
+          - text: Orders Completed
+          - generic [ref=f4e60]: 0%
+        - generic [ref=f4e61]:
+          - progressbar:
+            - generic: 0%
+      - listitem [ref=f4e62]:
+        - generic [ref=f4e63]:
+          - text: Orders Processing
+          - generic [ref=f4e64]: 0%
+        - generic [ref=f4e65]:
+          - progressbar:
+            - generic: 0%
+      - listitem [ref=f4e66]:
+        - generic [ref=f4e67]:
+          - text: Other Statuses
+          - generic [ref=f4e68]: 0%
+        - generic [ref=f4e69]:
+          - progressbar:
+            - generic: 0%
+  - generic [ref=f4e70]:
+    - generic [ref=f4e72]:
+      - generic [ref=f4e73]:
+        - link "Orders" [ref=f4e74] [cursor=pointer]:
+          - /url: http://localhost/opencart/admin/index.php?route=sale/order&user_token=c6de727f20904ecf9d9b7e40a8541daa&filter_customer_id=1
+        - button "Save" [ref=f4e76] [cursor=pointer]
+        - link "Back" [ref=f4e78] [cursor=pointer]:
+          - /url: http://localhost/opencart/admin/index.php?route=customer/customer&user_token=c6de727f20904ecf9d9b7e40a8541daa
+      - heading "Customers" [level=1] [ref=f4e80]
+      - list [ref=f4e81]:
+        - listitem [ref=f4e82]:
+          - link "Home" [ref=f4e83] [cursor=pointer]:
+            - /url: http://localhost/opencart/admin/index.php?route=common/dashboard&user_token=c6de727f20904ecf9d9b7e40a8541daa
+        - listitem [ref=f4e84]:
+          - text: 
+          - link "Customers" [ref=f4e85] [cursor=pointer]:
+            - /url: http://localhost/opencart/admin/index.php?route=customer/customer&user_token=c6de727f20904ecf9d9b7e40a8541daa
+    - generic [ref=f4e87]:
+      - generic [ref=f4e88]: Edit Customer
+      - generic [ref=f4e90]:
+        - tablist [ref=f4e91]:
+          - tab "General" [selected] [ref=f4e92] [cursor=pointer]
+          - tab "Addresses" [ref=f4e93] [cursor=pointer]
+          - tab "Payment Methods" [ref=f4e94] [cursor=pointer]
+          - tab "History" [ref=f4e95] [cursor=pointer]
+          - tab "Transactions" [ref=f4e96] [cursor=pointer]
+          - tab "Reward Points" [ref=f4e97] [cursor=pointer]
+          - tab "IP Addresses" [ref=f4e98] [cursor=pointer]
+          - tab "Authorize" [ref=f4e99] [cursor=pointer]
+        - tabpanel [ref=f4e101]:
+          - generic [ref=f4e102]:
+            - group "Customer Details" [ref=f4e103]:
+              - generic [ref=f4e105]:
+                - generic [ref=f4e106]: Store
+                - combobox "Store" [ref=f4e108]:
+                  - option "Default" [selected]
+              - generic [ref=f4e109]:
+                - generic [ref=f4e110]: Language
+                - combobox "Language" [ref=f4e112]:
+                  - option "English" [selected]
+              - generic [ref=f4e113]:
+                - generic [ref=f4e114]: Customer Group
+                - combobox "Customer Group" [ref=f4e116]:
+                  - option "Default" [selected]
+                  - option "Retail"
+                  - option "Wholesale"
+              - generic [ref=f4e117]:
+                - generic [ref=f4e118]: "* First Name"
+                - textbox "* First Name" [ref=f4e120]:
+                  - /placeholder: First Name
+                  - text: Else
+              - generic [ref=f4e121]:
+                - generic [ref=f4e122]: "* Last Name"
+                - textbox "* Last Name" [ref=f4e124]:
+                  - /placeholder: Last Name
+                  - text: Thompson
+              - generic [ref=f4e125]:
+                - generic [ref=f4e126]: "* E-Mail"
+                - textbox "* E-Mail" [ref=f4e128]:
+                  - /placeholder: E-Mail
+                  - text: opencart_1796221984957_bruce_hermiston66@example.com
+              - generic [ref=f4e129]:
+                - generic [ref=f4e130]: Telephone
+                - textbox "Telephone" [ref=f4e132]
+            - group "Password" [ref=f4e133]:
+              - generic [ref=f4e135]:
+                - generic [ref=f4e136]: "* Password"
+                - textbox "* Password" [ref=f4e138]:
+                  - /placeholder: Password
+              - generic [ref=f4e139]:
+                - generic [ref=f4e140]: "* Confirm"
+                - textbox "* Confirm" [ref=f4e142]:
+                  - /placeholder: Confirm
+            - group "Other" [ref=f4e143]:
+              - generic [ref=f4e145]:
+                - generic [ref=f4e146]: Newsletter
+                - checkbox [ref=f4e149]
+              - generic [ref=f4e150]:
+                - generic [ref=f4e151]: Status
+                - checkbox [checked] [ref=f4e154]
+              - generic [ref=f4e155]:
+                - generic [ref=f4e156]: Safe
+                - generic [ref=f4e157]:
+                  - checkbox [ref=f4e159]
+                  - generic [ref=f4e160]: Set to true to avoid this customer from being caught by the anti-fraud system
+              - generic [ref=f4e161]:
+                - generic [ref=f4e162]: Commenter
+                - generic [ref=f4e163]:
+                  - checkbox [ref=f4e165]
+                  - generic [ref=f4e166]: Set to true to allow customer from being caught by the anti-spam system
+  - contentinfo [ref=f4e167]:
+    - link "OpenCart" [ref=f4e168] [cursor=pointer]:
+      - /url: https://www.opencart.com
+    - text: © 2009-2026 All Rights Reserved.Version 4.1.0.4

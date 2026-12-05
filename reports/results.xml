@@ -1,0 +1,78 @@
+<testsuites id="" name="" tests="21" failures="0" skipped="0" errors="0" time="28.768304">
+<testsuite name="api\fakestore-auth.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.067" errors="0">
+<testcase name="FakeStore Authentication API Tests › POST - Successful login @master @sanity @api" classname="api\fakestore-auth.spec.ts" time="1.067">
+</testcase>
+</testsuite>
+<testsuite name="api\fakestore-carts.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="5" failures="0" skipped="0" time="3.597" errors="0">
+<testcase name="FakeStore Carts API Tests › GET - All carts @master @sanity @api" classname="api\fakestore-carts.spec.ts" time="0.943">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Cart by ID @master @sanity @api" classname="api\fakestore-carts.spec.ts" time="0.573">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - User cart @master @sanity @api" classname="api\fakestore-carts.spec.ts" time="0.553">
+</testcase>
+<testcase name="FakeStore Carts API Tests › GET - Carts with limit @master @sanity @api" classname="api\fakestore-carts.spec.ts" time="0.613">
+</testcase>
+<testcase name="FakeStore Carts API Tests › JSON Schema - Cart response @master @sanity @api" classname="api\fakestore-carts.spec.ts" time="0.915">
+</testcase>
+</testsuite>
+<testsuite name="api\fakestore-crud-workflows.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="3" failures="0" skipped="0" time="2.801" errors="0">
+<testcase name="FakeStore API CRUD Workflows › Product CRUD workflow @master @sanity @end-to-end @api" classname="api\fakestore-crud-workflows.spec.ts" time="0.807">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="FakeStore API CRUD Workflows › User CRUD workflow @master @sanity @end-to-end @api" classname="api\fakestore-crud-workflows.spec.ts" time="1.08">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="FakeStore API CRUD Workflows › Cart CRUD workflow @master @sanity @end-to-end @api" classname="api\fakestore-crud-workflows.spec.ts" time="0.914">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="api\fakestore-products.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="6" failures="0" skipped="0" time="3.199" errors="0">
+<testcase name="FakeStore Products API Tests › GET - All products @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.593">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Product by ID @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.507">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products with limit @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.503">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - All categories @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.493">
+</testcase>
+<testcase name="FakeStore Products API Tests › GET - Products by category @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.435">
+</testcase>
+<testcase name="FakeStore Products API Tests › JSON Schema - Product response @master @sanity @api" classname="api\fakestore-products.spec.ts" time="0.668">
+</testcase>
+</testsuite>
+<testsuite name="api\fakestore-users.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="4" failures="0" skipped="0" time="2.61" errors="0">
+<testcase name="FakeStore Users API Tests › GET - All users @master @sanity @api" classname="api\fakestore-users.spec.ts" time="0.676">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - User by ID @master @sanity @api" classname="api\fakestore-users.spec.ts" time="0.601">
+</testcase>
+<testcase name="FakeStore Users API Tests › GET - Users with limit @master @sanity @api" classname="api\fakestore-users.spec.ts" time="0.57">
+</testcase>
+<testcase name="FakeStore Users API Tests › JSON Schema - User response @master @sanity @api" classname="api\fakestore-users.spec.ts" time="0.763">
+</testcase>
+</testsuite>
+<testsuite name="db\opencart-customer-e2e.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="1" failures="0" skipped="0" time="12.606" errors="0">
+<testcase name="OpenCart customer UI, admin, and MySQL workflow @master @sanity @end-to-end @db" classname="db\opencart-customer-e2e.spec.ts" time="12.606">
+<system-out>
+<![CDATA[✅ OpenCart customer verified in UI, Admin, and MySQL!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="web\end-to-end-shopping.spec.ts" timestamp="2026-12-05T14:23:02.718Z" hostname="chromium" tests="1" failures="0" skipped="0" time="15.559" errors="0">
+<testcase name="End-to-end shopping flow @master @sanity @regression @web" classname="web\end-to-end-shopping.spec.ts" time="15.559">
+<system-out>
+<![CDATA[✅ End-to-end shopping flow completed successfully!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

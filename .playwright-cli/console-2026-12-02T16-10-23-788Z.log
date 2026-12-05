@@ -1,0 +1,10 @@
+[    2062ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost/opencart/admin/index.php:1
+[   26629ms] [LOG] ce.Event @ http://localhost/opencart/admin/view/javascript/common.js:146
+[   26631ms] [LOG] JSHandle@node @ http://localhost/opencart/admin/view/javascript/common.js:147
+[   26632ms] [LOG] action http://localhost/opencart/admin/index.php?route=common/login.login&login_token=3582e01331928525229df7551a92faa4 @ http://localhost/opencart/admin/view/javascript/common.js:148
+[   26633ms] [LOG] button [object HTMLButtonElement] @ http://localhost/opencart/admin/view/javascript/common.js:149
+[   26635ms] [LOG] method post @ http://localhost/opencart/admin/view/javascript/common.js:150
+[   26635ms] [LOG] enctype application/x-www-form-urlencoded @ http://localhost/opencart/admin/view/javascript/common.js:151
+[   26643ms] [LOG] username=admin&password=admin @ http://localhost/opencart/admin/view/javascript/common.js:152
+[   27084ms] [LOG] {redirect: http://localhost/opencart/admin/index.php?route=co…board&user_token=c6de727f20904ecf9d9b7e40a8541daa} @ http://localhost/opencart/admin/view/javascript/common.js:174
+[   27084ms] [LOG] success @ http://localhost/opencart/admin/view/javascript/common.js:175

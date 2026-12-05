@@ -1,0 +1,2 @@
+[    1095ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "username"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost/opencart/admin/index.php?route=customer/customer.form&user_token=c6de727f20904ecf9d9b7e40a8541daa&customer_id=1:1
+[    1095ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost/opencart/admin/index.php?route=customer/customer.form&user_token=c6de727f20904ecf9d9b7e40a8541daa&customer_id=1:1
