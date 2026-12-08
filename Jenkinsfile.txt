@@ -36,6 +36,11 @@ pipeline {
       choices: ['headless', 'headed'],
       description: 'Run tests in headless or headed mode'
     )
+    string(
+      name: 'WEB_APP_URL',
+      defaultValue: 'http://localhost/opencart/',
+      description: 'OpenCart base URL reachable from the Jenkins agent'
+    )
   }
   environment {
     NODE_ENV = 'test'
