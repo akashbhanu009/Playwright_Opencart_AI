@@ -9,7 +9,7 @@ test.describe.serial('FakeStore API CRUD Workflows', () => {
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
     const USER_ID = Number(process.env.USER_ID ?? 1);
 
-    test('Product CRUD workflow @master @sanity @end-to-end @api', async ({ request }) => {
+    test('Product CRUD workflow @master @sanity @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateProductPayload();
         const createResponse = await request.post(`${BASE_URL}${Routes.CREATE_PRODUCT}`, { data: createPayload });
         expect(createResponse.status()).toBe(201);
@@ -32,7 +32,7 @@ test.describe.serial('FakeStore API CRUD Workflows', () => {
         expect(deleteResponse.status()).toBe(200);
     });
 
-    test('User CRUD workflow @master @sanity @end-to-end @api', async ({ request }) => {
+    test('User CRUD workflow @master @sanity @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateUserPayload();
         const createResponse = await request.post(`${BASE_URL}${Routes.CREATE_USER}`, { data: createPayload });
         expect(createResponse.status()).toBe(201);
@@ -54,7 +54,7 @@ test.describe.serial('FakeStore API CRUD Workflows', () => {
         expect(deleteResponse.status()).toBe(200);
     });
 
-    test('Cart CRUD workflow @master @sanity @end-to-end @api', async ({ request }) => {
+    test('Cart CRUD workflow @master @sanity @api', async ({ request }) => {
         const createPayload = RandomDataUtil.generateCartPayload(USER_ID);
         const createResponse = await request.post(`${BASE_URL}${Routes.CREATE_CART}`, { data: createPayload });
         expect(createResponse.status()).toBe(201);

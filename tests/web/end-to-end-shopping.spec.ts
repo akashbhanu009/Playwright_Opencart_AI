@@ -1,7 +1,7 @@
 /**
  * Test Case: End-to-end OpenCart customer shopping flow
  *
- * Tags: @master @sanity @regression @web
+ * Tags: @master @sanity @regression @web @end-to-end
  *
  * Steps:
  * 1) Open the application and register a new customer
@@ -18,7 +18,7 @@ import { Helper } from '../../utils/helper';
 
 dotenv.config();
 
-test('End-to-end shopping flow @master @sanity @regression @web', async ({
+test('End-to-end shopping flow @master @sanity @regression @web @end-to-end', async ({
     page,
     homePage,
     registrationPage,
