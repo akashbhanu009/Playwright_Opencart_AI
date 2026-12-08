@@ -28,7 +28,7 @@ test('End-to-end shopping flow @master @sanity @regression @web', async ({
     productPage,
     cartPage,
 }) => {
-    const appUrl = 'http://localhost/opencart/';
+    const appUrl = process.env.WEB_APP_URL || 'http://localhost/opencart/';
     const firstName = RandomDataUtil.getFirstName();
     const lastName = RandomDataUtil.getLastName();
     const email = `opencart_${Date.now()}_${RandomDataUtil.getUsername()}@example.com`;

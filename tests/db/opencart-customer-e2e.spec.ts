@@ -24,8 +24,11 @@ test('OpenCart customer UI, admin, and MySQL workflow @master @sanity @end-to-en
     adminLoginPage,
     adminCustomerPage,
 }) => {
-    const frontendUrl = 'http://localhost/opencart/';
-    const adminUrl = 'http://localhost/opencart/admin/index.php';
+    const frontendUrl = process.env.WEB_APP_URL || 'http://localhost/opencart/';
+    const adminUrl = new URL(
+        'admin/index.php',
+        frontendUrl.endsWith('/') ? frontendUrl : `${frontendUrl}/`
+    ).toString();
     const adminUsername = process.env.ADMIN_USERNAME || 'admin';
     const adminPassword = process.env.ADMIN_PASSWORD || 'admin';
 

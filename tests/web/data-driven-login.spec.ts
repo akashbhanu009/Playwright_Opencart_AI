@@ -1,5 +1,8 @@
+import dotenv from 'dotenv';
 import { test, expect } from '../../fixtures/pageFixtures';
 import { DataProvider } from '../../utils/DataReader';
+
+dotenv.config();
 
 type LoginDataRow = {
     testName: string;
@@ -18,7 +21,7 @@ for (const [index, row] of loginData.entries()) {
         loginPage,
         myAccountPage,
     }) => {
-        const appUrl = 'http://localhost/opencart/';
+        const appUrl = process.env.WEB_APP_URL || 'http://localhost/opencart/';
         const email = row.email?.trim() ?? '';
         const password = row.password?.trim() ?? '';
 
